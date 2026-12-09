@@ -107,7 +107,7 @@ jobs:
           tag_name: "${{ env.VERSION }}"
           name: "Release ${{ env.VERSION }}"
           body: "${{ env.CHANGELOG }}"
-          draft: false
+          draft: true
           prerelease: false
 
       - name: Force update release file
@@ -119,3 +119,4 @@ jobs:
           files: "${{ env.ZIP_NAME }}.zip"
           tag_name: "${{ env.VERSION }}"
           name: "Release ${{ env.VERSION }}"
+          draft: true
