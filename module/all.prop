@@ -56,6 +56,7 @@ persist.sys.hyper_transition=true
 persist.sys.hyper_transition_v=3
 persist.sys.element_transition_supported=true
 persist.sys.multi_task.mask_blur_enable=true
+persist.sys.bionic_material_supported=true
 #$end_highend
 
 #$start_bluroff
