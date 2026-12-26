@@ -4,6 +4,12 @@ A Magisk/KernelSU/APatch module to unlock high-end features on all Xiaomi device
 ---
 
 # Changelog:
+### v.2.4.0
+- Add support for bionic material.
+- Add support for glass types in HOS4.
+- Add support for new prop migration in HOS4.
+- **Note:** HyperOS 4 has moved and made the previous deviceLevelList implementation obsolete. This version of the module only has one toggle for level 3 which is baked into high-end mode. So the device level list switcher in the WebUI will not function for HyperOS 4 properly. I simply don't have the time or the motivation to implement full functionality for the option for HyperOS 4, espically since most users use it at the maximum anyway. **So it will stay at the maximum setting if high-end mode is enabled,** until the next update.
+
 ### v2.3.2
 - Fix Stacked Recents.
 - Might Fix other features too.
